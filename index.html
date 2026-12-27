@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#00429D">
+    <meta name="description" content="Katalog resmi Aplikasi Premium by ponpon. Netflix, Spotify, YouTube, Canva, CapCut, ChatGPT, Gemini AI dan 20+ aplikasi lainnya. Harga terjangkau, ready harian, order langsung via WhatsApp.">
+    <meta property="og:title" content="APLIKASI PREMIUM — by ponpon">
+    <meta property="og:description" content="Small Prices · Good Upgrades. 23+ aplikasi premium mulai Rp7.000. Klik harga langsung order via WhatsApp!">
+    <meta property="og:type" content="website">
+    <title>APLIKASI PREMIUM — by ponpon</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Anton', 'Impact', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+                        sans: ['DM Sans', 'Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: '#F6F2E9',
+                        creamdark: '#ECE5D5',
+                        paper: '#FAF7F0',
+                        cobalt: '#00429D',
+                        cobaltdeep: '#003075',
+                        terracotta: '#B54D2F',
+                        ink: '#22262E',
+                        muted: '#5A5D63',
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        :root {
+            --cream: #F6F2E9;
+            --paper: #FAF7F0;
+            --cobalt: #00429D;
+            --cobalt-deep: #003075;
+            --terracotta: #B54D2F;
+            --ink: #22262E;
+            --muted: #5A5D63;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #E7E1D3;
+            background-image:
+                radial-gradient(rgba(0, 66, 157, 0.05) 1px, transparent 0),
+                linear-gradient(155deg, #EDE7DA 0%, #F4EFE4 50%, #E6DFCE 100%);
+            background-size: 22px 22px, 100% 100%;
+            background-attachment: fixed;
+            font-family: 'DM Sans', system-ui, sans-serif;
+            color: var(--ink);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Editorial poster / catalog card surface */
+        .editorial-surface {
+            background-color: #F6F2E9;
+            background-image:
+                linear-gradient(180deg, rgba(255, 253, 248, 0.8) 0%, rgba(246, 242, 233, 0.96) 55%, rgba(238, 231, 216, 0.82) 100%),
+                radial-gradient(rgba(130, 110, 80, 0.045) 1px, transparent 0);
+            background-size: 100% 100%, 4px 4px;
+            border: 1px solid rgba(0, 66, 157, 0.16);
+            box-shadow:
+                0 16px 38px -20px rgba(0, 48, 117, 0.24),
+                0 2px 10px -4px rgba(34, 38, 46, 0.07);
+        }
+
+        .poster-card {
+            background-color: #F6F2E9;
+            background-image:
+                linear-gradient(180deg, rgba(255, 253, 248, 0.78) 0%, rgba(246, 242, 233, 0.96) 50%, rgba(238, 231, 216, 0.82) 100%),
+                radial-gradient(rgba(130, 110, 80, 0.045) 1px, transparent 0);
+            background-size: 100% 100%, 4px 4px;
+            border: 1px solid rgba(0, 66, 157, 0.18);
+            box-shadow:
+                0 24px 50px -20px rgba(0, 48, 117, 0.25),
+                0 4px 14px -4px rgba(34, 38, 46, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .catalog-card {
+            background-color: #FAF7F0;
+            border: 1px solid rgba(0, 66, 157, 0.15);
+            box-shadow: 0 8px 24px -18px rgba(0, 48, 117, 0.28);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+
+        @media (hover: hover) {
+            .catalog-card:hover {
+                transform: translateY(-2px);
+                border-color: rgba(0, 66, 157, 0.34);
+                box-shadow: 0 16px 32px -18px rgba(0, 48, 117, 0.34);
+            }
+        }
+
+        .rule-cobalt {
+            border-color: rgba(0, 66, 157, 0.18);
+        }
+
+        .giant-type {
+            font-family: 'Anton', Impact, sans-serif;
+            letter-spacing: 0.015em;
+            line-height: 0.94;
+            color: var(--cobalt);
+            text-transform: uppercase;
+        }
+
+        /* Interactive price button */
+        .price-btn {
+            background-color: #F6F2E9;
+            color: var(--cobalt);
+            border: 1.5px solid var(--cobalt);
+            transition: all 0.16s ease;
+        }
+
+        .price-btn:hover {
+            background-color: var(--cobalt);
+            color: #FAF7F0;
+            box-shadow: 0 5px 12px -5px rgba(0, 66, 157, 0.45);
+        }
+
+        .price-btn:active {
+            transform: scale(0.96);
+        }
+
+        /* Add-to-cart mini button */
+        .cart-add-btn {
+            border: 1.5px solid rgba(0, 66, 157, 0.25);
+            color: var(--cobalt);
+            background-color: transparent;
+            transition: all 0.16s ease;
+        }
+
+        .cart-add-btn:hover {
+            border-color: var(--cobalt);
+            background-color: rgba(0, 66, 157, 0.08);
+        }
+
+        .cart-add-btn.added {
+            background-color: var(--terracotta);
+            border-color: var(--terracotta);
+            color: #FAF7F0;
+        }
+
+        /* Crisp app icon frame */
+        .app-icon-frame {
+            background-color: #FFFFFF;
+            border: 1px solid rgba(0, 66, 157, 0.15);
+            box-shadow: 0 2px 6px rgba(0, 48, 117, 0.08);
+        }
+
+        /* Filter chips */
+        .chip-btn {
+            background-color: #FAF7F0;
+            color: var(--ink);
+            border: 1px solid rgba(0, 66, 157, 0.22);
+            transition: all 0.16s ease;
+            white-space: nowrap;
+        }
+
+        .chip-btn:hover {
+            border-color: var(--cobalt);
+            color: var(--cobalt);
+        }
+
+        .chip-btn.active {
+            background-color: var(--cobalt);
+            color: #FAF7F0;
+            border-color: var(--cobalt);
+            box-shadow: 0 6px 14px -8px rgba(0, 66, 157, 0.65);
+        }
+
+        /* Marquee / ticker */
+        @keyframes tickerScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tickerScroll 26s linear infinite;
+        }
+        .ticker-wrap:hover .ticker-track {
+            animation-play-state: paused;
+        }
+
+        /* Subtle fade animations */
+        @keyframes posterFade {
+            from { opacity: 0.35; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-poster {
+            animation: posterFade 0.26s ease-out;
+        }
+
+        @keyframes pulseHighlight {
+            0% { box-shadow: 0 0 0 0 rgba(181, 77, 47, 0.45); }
+            70% { box-shadow: 0 0 0 10px rgba(181, 77, 47, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(181, 77, 47, 0); }
+        }
+        .card-highlight {
+            border-color: #B54D2F !important;
+            animation: pulseHighlight 1.1s ease-out;
+        }
+
+        @keyframes drawerIn {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+        @keyframes drawerInDesktop {
+            from { transform: translateX(100%); }
+            to { transform: translateX(0); }
+        }
+        .drawer-panel {
+            animation: drawerIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        @media (min-width: 640px) {
+            .drawer-panel {
+                animation: drawerInDesktop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+        }
+
+        .cover-meta-rule {
+            border-left: 1px solid rgba(0, 66, 157, 0.38);
+        }
+
+        /* Clean hidden scrollbars for mobile horizontal strips */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* FAQ accordion smooth chevron */
+        details[open] .faq-chevron {
+            transform: rotate(180deg);
+        }
+        .faq-chevron {
+            transition: transform 0.2s ease;
+        }
+
+        /* Safe area bottom padding for notched phones */
+        .pb-safe {
+            padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+        }
+
+        .mobile-bar-spacer {
+            padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+        }
+        @media (min-width: 640px) {
+            .mobile-bar-spacer {
+                padding-bottom: 3rem;
+            }
+        }
+    </style>
+</head>
+<body class="mobile-bar-spacer">
+
+    <!-- Top Running Promo Ticker -->
+    <div class="w-full bg-cobalt text-cream overflow-hidden py-1.5 border-b border-cobaltdeep/50 ticker-wrap select-none">
+        <div class="ticker-track text-[11px] font-bold uppercase tracking-[0.18em]">
+            <span class="px-5">★ Ready Stock Harian</span>
+            <span class="px-5 text-cream/70">•</span>
+            <span class="px-5">Proses Cepat via WhatsApp</span>
+            <span class="px-5 text-cream/70">•</span>
+            <span class="px-5">23+ Aplikasi Mulai Rp7.000</span>
+            <span class="px-5 text-cream/70">•</span>
+            <span class="px-5">No SS No Garansi</span>
+            <span class="px-5 text-cream/70">•</span>
+            <span class="px-5">★ Ready Stock Harian</span>
+            <span class="px-5 text-cream/70">•</span>
+            <span class="px-5">Proses Cepat via WhatsApp</span>
+            <span class="px-5 text-cream/70">•</span>
+            <span class="px-5">23+ Aplikasi Mulai Rp7.000</span>
+            <span class="px-5 text-cream/70">•</span>
+            <span class="px-5">No SS No Garansi</span>
+            <span class="px-5 text-cream/70">•</span>
+        </div>
+    </div>
+
+    <!-- Sticky App Header -->
+    <header class="sticky top-0 z-40 w-full bg-paper/92 backdrop-blur-md border-b border-cobalt/15 shadow-sm">
+        <div class="max-w-6xl mx-auto px-3.5 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+            <!-- Brand -->
+            <a href="#top" class="flex items-center gap-2.5 min-w-0 shrink">
+                <div class="w-9 h-9 bg-cobalt text-cream flex items-center justify-center font-serif italic font-bold text-xl leading-none shrink-0 rounded-sm shadow-sm">
+                    p.
+                </div>
+                <div class="min-w-0">
+                    <p class="font-serif italic font-bold text-cobalt text-lg sm:text-xl leading-none truncate">Aplikasi Premium</p>
+                    <p class="text-[10px] font-bold uppercase tracking-[0.16em] text-terracotta mt-0.5 truncate">by ponpon</p>
+                </div>
+            </a>
+
+            <!-- Right Controls -->
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <!-- Mode Switcher: Katalog / Poster -->
+                <div role="tablist" aria-label="Pilih tampilan" class="inline-flex bg-creamdark/80 p-0.5 border border-cobalt/20 rounded-sm">
+                    <button id="modeCatalogBtn" type="button" role="tab" aria-selected="true"
+                        class="px-2.5 sm:px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] rounded-[2px] transition-all bg-cobalt text-cream">
+                        Katalog
+                    </button>
+                    <button id="modePosterBtn" type="button" role="tab" aria-selected="false"
+                        class="px-2.5 sm:px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] rounded-[2px] transition-all text-cobalt hover:bg-cream/70">
+                        Poster
+                    </button>
+                </div>
+
+                <!-- Cart Drawer Button -->
+                <button id="openCartBtn" type="button" aria-label="Buka keranjang pesanan"
+                    class="relative inline-flex items-center justify-center gap-1.5 h-9 px-2.5 sm:px-3.5 bg-paper hover:bg-cobalt hover:text-cream text-cobalt border border-cobalt/35 rounded-sm text-[11px] font-bold uppercase tracking-[0.08em] transition-colors active:scale-95">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                    <span class="hidden sm:inline">Keranjang</span>
+                    <span id="cartCountBadge" class="hidden min-w-[18px] h-[18px] px-1 bg-terracotta text-cream rounded-full text-[10px] font-bold leading-[18px] text-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="top" class="max-w-6xl mx-auto px-3.5 sm:px-6 pt-5 sm:pt-7">
+
+        <!-- ================================================================ -->
+        <!-- KATALOG WEB VIEW (DEFAULT - MOBILE FIRST)                        -->
+        <!-- ================================================================ -->
+        <main id="catalogView">
+            <!-- Hero Promo Banner -->
+            <section class="editorial-surface rounded-sm p-5 sm:p-8 lg:p-10 mb-5 sm:mb-7 relative overflow-hidden">
+                <!-- Decorative editorial corner label -->
+                <div class="hidden md:flex absolute top-5 right-6 items-center gap-2 text-[10.5px] font-bold uppercase tracking-[0.18em] text-terracotta">
+                    <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+                    <span>Katalog Resmi • 2026</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+                    <!-- Left Copy -->
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2 px-2.5 py-1 bg-paper border border-cobalt/20 text-[10.5px] font-bold uppercase tracking-[0.16em] text-terracotta mb-3.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
+                            <span>Ready Daily · Fast Process</span>
+                        </div>
+
+                        <h1 class="giant-type text-[3.1rem] sm:text-[4.25rem] lg:text-[4.9rem] leading-[0.92]">
+                            APLIKASI<br>PREMIUM
+                        </h1>
+
+                        <p class="font-serif italic font-semibold text-cobalt text-[1.4rem] sm:text-[1.7rem] leading-tight mt-2.5">
+                            Small Prices · Good Upgrades.
+                        </p>
+
+                        <p class="text-sm sm:text-[15px] text-ink/80 leading-relaxed mt-2.5 max-w-xl">
+                            Lengkap buat streaming film, dengerin musik, editing foto/video, sampai AI produktivitas.
+                            Tinggal <strong class="text-cobalt">klik harga</strong> buat pesan otomatis ke WhatsApp, atau kumpulkan beberapa paket di <strong class="text-cobalt">keranjang</strong>.
+                        </p>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-wrap items-center gap-2.5 mt-5">
+                            <a id="heroWaBtn" href="#" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 px-5 py-3 bg-cobalt hover:bg-cobaltdeep text-cream text-xs sm:text-[13px] font-bold uppercase tracking-[0.12em] rounded-sm shadow-md transition-all active:scale-[0.98] flex-1 sm:flex-none">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.67-1.4 1.28-1.92 1.36-.49.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.61-2.88-1.24-4.76-4.15-4.9-4.34-.14-.19-1.17-1.56-1.17-2.97s.74-2.1 1-2.39c.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.81 1.97.88 2.11.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.12.19-.29.38-.24.64-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/>
+                                </svg>
+                                <span>Order WhatsApp</span>
+                            </a>
+                            <button id="heroCopyWaBtn" type="button"
+                                class="inline-flex items-center justify-center gap-1.5 px-4 py-3 bg-paper hover:bg-creamdark text-cobalt border border-cobalt/35 text-xs font-bold uppercase tracking-[0.1em] rounded-sm transition-colors active:scale-[0.98]">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                                </svg>
+                                <span id="heroCopyLabel">Salin WA</span>
+                            </button>
+                            <button id="heroPosterBtn" type="button"
+                                class="inline-flex items-center justify-center gap-1.5 px-4 py-3 bg-transparent hover:bg-cobalt/5 text-terracotta border border-terracotta/40 text-xs font-bold uppercase tracking-[0.1em] rounded-sm transition-colors active:scale-[0.98]">
+                                <span>Mode Poster</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
+
+                        <!-- Guarantee Note -->
+                        <div class="mt-4 pt-3.5 border-t rule-cobalt flex flex-wrap items-center gap-x-5 gap-y-1.5 text-[11px] font-bold uppercase tracking-[0.12em]">
+                            <span class="text-terracotta">⚠ No SS No Garansi</span>
+                            <span class="text-muted">WA: <strong class="text-ink">089512402112</strong></span>
+                            <span class="text-muted">Affordable · Clean · Ready</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Visual Stats + App Mosaic -->
+                    <div class="lg:col-span-5 flex flex-col gap-3.5">
+                        <!-- Mini Stats Row -->
+                        <div class="grid grid-cols-3 gap-2.5">
+                            <div class="bg-paper/90 border rule-cobalt p-3 text-center rounded-sm">
+                                <p id="statAppCount" class="font-display text-cobalt text-2xl sm:text-3xl leading-none">23</p>
+                                <p class="text-[10px] font-bold uppercase tracking-[0.1em] text-muted mt-1">Aplikasi</p>
+                            </div>
+                            <div class="bg-paper/90 border rule-cobalt p-3 text-center rounded-sm">
+                                <p class="font-display text-terracotta text-2xl sm:text-3xl leading-none">7K</p>
+                                <p class="text-[10px] font-bold uppercase tracking-[0.1em] text-muted mt-1">Mulai Dari</p>
+                            </div>
+                            <div class="bg-paper/90 border rule-cobalt p-3 text-center rounded-sm">
+                                <p class="font-display text-cobalt text-2xl sm:text-3xl leading-none">52</p>
+                                <p class="text-[10px] font-bold uppercase tracking-[0.1em] text-muted mt-1">Pilihan Paket</p>
+                            </div>
+                        </div>
+
+                        <!-- Popular Apps Showcase Box -->
+                        <div class="bg-paper/90 border rule-cobalt p-3.5 rounded-sm">
+                            <div class="flex items-center justify-between mb-2.5">
+                                <span class="text-[10.5px] font-bold uppercase tracking-[0.15em] text-terracotta">Paling Dicari</span>
+                                <span class="font-serif italic text-muted text-[13px]">Tap untuk lompat</span>
+                            </div>
+                            <div id="popularAppsGrid" class="grid grid-cols-4 gap-2"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Search & Category Filter Bar -->
+            <section id="katalogAnchor" class="mb-5 sm:mb-6 space-y-3">
+                <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+                    <!-- Search Input -->
+                    <div class="relative flex-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-cobalt/60 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+                        </svg>
+                        <input
+                            id="searchInput"
+                            type="search"
+                            autocomplete="off"
+                            placeholder="Cari aplikasi atau paket (mis. Netflix, Canva, lifetime, private...)"
+                            class="w-full h-11 pl-10 pr-10 bg-paper border border-cobalt/25 focus:border-cobalt focus:outline-none focus:ring-2 focus:ring-cobalt/15 rounded-sm text-sm text-ink placeholder:text-muted/75 shadow-sm"
+                        />
+                        <button id="clearSearchBtn" type="button" aria-label="Hapus pencarian"
+                            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 items-center justify-center rounded-full bg-creamdark text-ink/70 hover:bg-cobalt hover:text-cream text-xs font-bold transition-colors">
+                            ✕
+                        </button>
+                    </div>
+
+                    <!-- Result Count Badge -->
+                    <div class="hidden sm:flex items-center justify-center px-3.5 h-11 bg-paper border border-cobalt/20 rounded-sm text-[11px] font-bold uppercase tracking-[0.12em] text-muted shrink-0">
+                        <span id="resultCountText">23 Aplikasi</span>
+                    </div>
+                </div>
+
+                <!-- Scrollable Category Chips -->
+                <div id="categoryChips" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 -mx-3.5 px-3.5 sm:mx-0 sm:px-0 sm:flex-wrap"></div>
+            </section>
+
+            <!-- Mobile Result Meta Line -->
+            <div class="flex sm:hidden items-center justify-between mb-3 px-0.5 text-[11px] font-bold uppercase tracking-[0.12em] text-muted">
+                <span id="resultCountMobile">23 Aplikasi</span>
+                <span class="font-serif italic normal-case tracking-normal text-[13px] text-cobalt">Tap + utk keranjang, klik harga utk WA</span>
+            </div>
+
+            <!-- Product Grid -->
+            <section id="catalogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 items-start"></section>
+
+            <!-- Empty Search State -->
+            <div id="emptyState" class="hidden editorial-surface rounded-sm p-10 text-center my-4">
+                <p class="font-display text-cobalt text-2xl uppercase">Yah, nggak ketemu</p>
+                <p class="text-sm text-muted mt-1.5">Coba kata kunci lain seperti <span class="font-semibold text-ink">Netflix</span>, <span class="font-semibold text-ink">Canva</span>, atau <span class="font-semibold text-ink">private</span>.</p>
+                <button id="resetFilterBtn" type="button" class="mt-4 px-5 py-2.5 bg-cobalt hover:bg-cobaltdeep text-cream text-xs font-bold uppercase tracking-[0.12em] rounded-sm transition-colors">
+                    Tampilkan Semua Aplikasi
+                </button>
+            </div>
+
+            <!-- Cara Order & FAQ Section -->
+            <section class="mt-10 sm:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-5">
+                <!-- How to Order Steps -->
+                <div class="lg:col-span-5 editorial-surface rounded-sm p-5 sm:p-6">
+                    <p class="text-[10.5px] font-bold uppercase tracking-[0.18em] text-terracotta">Simpel & Cepat</p>
+                    <h2 class="giant-type text-[1.9rem] sm:text-[2.1rem] mt-1">CARA ORDER</h2>
+                    <ol class="mt-4 space-y-3.5">
+                        <li class="flex items-start gap-3">
+                            <span class="w-7 h-7 bg-cobalt text-cream font-display text-sm flex items-center justify-center rounded-sm shrink-0 mt-0.5">01</span>
+                            <div>
+                                <p class="text-sm font-bold text-ink">Pilih Aplikasi & Paket</p>
+                                <p class="text-xs sm:text-[13px] text-muted mt-0.5 leading-relaxed">Pakai fitur cari atau filter kategori buat nemuin paket yang pas.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-7 h-7 bg-cobalt text-cream font-display text-sm flex items-center justify-center rounded-sm shrink-0 mt-0.5">02</span>
+                            <div>
+                                <p class="text-sm font-bold text-ink">Klik Harga atau Tambah Keranjang</p>
+                                <p class="text-xs sm:text-[13px] text-muted mt-0.5 leading-relaxed">Order 1 item tinggal klik harga. Order banyak? Klik ikon <strong class="text-cobalt">+</strong> lalu kirim sekaligus.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-7 h-7 bg-terracotta text-cream font-display text-sm flex items-center justify-center rounded-sm shrink-0 mt-0.5">03</span>
+                            <div>
+                                <p class="text-sm font-bold text-ink">Konfirmasi & Proses</p>
+                                <p class="text-xs sm:text-[13px] text-muted mt-0.5 leading-relaxed">Kirim pesan otomatis ke WhatsApp ponpon (<span class="font-semibold text-ink">089512402112</span>). Pesanan diproses secepatnya.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- FAQ Accordion -->
+                <div class="lg:col-span-7 editorial-surface rounded-sm p-5 sm:p-6">
+                    <p class="text-[10.5px] font-bold uppercase tracking-[0.18em] text-terracotta">Info Penting</p>
+                    <h2 class="giant-type text-[1.9rem] sm:text-[2.1rem] mt-1">KETENTUAN & FAQ</h2>
+                    <div class="mt-4 divide-y divide-cobalt/15 border-t border-b border-cobalt/15">
+                        <details class="group py-3" open>
+                            <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-sm text-ink">
+                                <span>Apa maksud "No SS No Garansi"?</span>
+                                <svg class="faq-chevron w-4 h-4 text-cobalt shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </summary>
+                            <p class="text-xs sm:text-[13px] text-muted mt-2 leading-relaxed pr-4">
+                                Setiap selesai login atau aktivasi akun, wajib simpan screenshot (SS) bukti aktif. Tanpa bukti SS, klaim garansi tidak dapat diproses.
+                            </p>
+                        </details>
+                        <details class="group py-3">
+                            <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-sm text-ink">
+                                <span>Apa beda paket Sharing dan Private?</span>
+                                <svg class="faq-chevron w-4 h-4 text-cobalt shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </summary>
+                            <p class="text-xs sm:text-[13px] text-muted mt-2 leading-relaxed pr-4">
+                                <strong class="text-ink">Sharing</strong> digunakan bersama beberapa user (harga lebih hemat, biasanya ada keterangan 3u/4u/6u/8u). <strong class="text-ink">Private</strong> digunakan sendiri sehingga lebih nyaman dan minim limit.
+                            </p>
+                        </details>
+                        <details class="group py-3">
+                            <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-sm text-ink">
+                                <span>Paket "Via Invite" pakai email sendiri?</span>
+                                <svg class="faq-chevron w-4 h-4 text-cobalt shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </summary>
+                            <p class="text-xs sm:text-[13px] text-muted mt-2 leading-relaxed pr-4">
+                                Ya! Untuk paket seperti YouTube Premium invite, Apple Music invite, Gemini AI, atau iQIYI Private, kamu bisa cantumkan email pribadi di kolom catatan keranjang atau langsung saat chat WA.
+                            </p>
+                        </details>
+                        <details class="group py-3">
+                            <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-sm text-ink">
+                                <span>Apakah harga di atas bisa berubah?</span>
+                                <svg class="faq-chevron w-4 h-4 text-cobalt shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </summary>
+                            <p class="text-xs sm:text-[13px] text-muted mt-2 leading-relaxed pr-4">
+                                Harga dan ketersediaan stok harian dapat menyesuaikan promo. Silakan klik tombol harga untuk menanyakan ready stock langsung ke ponpon.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================================================================ -->
+        <!-- POSTER / SLIDE VIEW (6 SLIDE EDITORIAL UNTUK SCREENSHOT / SWIPE) -->
+        <!-- ================================================================ -->
+        <section id="posterView" class="hidden flex-col items-center">
+            <!-- Poster Sub-toolbar -->
+            <div class="w-full max-w-5xl flex flex-wrap items-center justify-between gap-2.5 mb-5 bg-paper/90 border border-cobalt/20 px-4 py-2.5 rounded-sm shadow-sm">
+                <div>
+                    <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-terracotta">Mode Poster • 6 Slide Katalog</p>
+                    <p class="text-xs text-muted">Cocok untuk swipe santai atau screenshot promosi IG / WA Story</p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="toggleGridBtn" type="button"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 border border-cobalt/35 bg-cream hover:bg-cobalt hover:text-cream text-cobalt font-bold text-[11px] uppercase tracking-[0.1em] rounded-sm transition-colors active:scale-95">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h6v6H4V6zm10 0h6v6h-6V6zM4 16h6v4H4v-4zm10 0h6v4h-6v-4z" />
+                        </svg>
+                        <span id="toggleGridText">Lihat Semua</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Carousel View Container -->
+            <div id="carouselContainer" class="w-full max-w-lg flex flex-col items-center">
+                <div class="relative w-full flex items-center justify-center">
+                    <button id="prevBtn" type="button" aria-label="Slide sebelumnya"
+                        class="hidden sm:flex absolute -left-14 z-20 w-10 h-10 bg-paper hover:bg-cobalt hover:text-cream text-cobalt border border-cobalt/35 items-center justify-center rounded-sm transition-colors shadow-sm disabled:opacity-30 disabled:pointer-events-none">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+
+                    <div id="activeSlideMount" class="w-full max-w-[440px] touch-pan-y"></div>
+
+                    <button id="nextBtn" type="button" aria-label="Slide berikutnya"
+                        class="hidden sm:flex absolute -right-14 z-20 w-10 h-10 bg-paper hover:bg-cobalt hover:text-cream text-cobalt border border-cobalt/35 items-center justify-center rounded-sm transition-colors shadow-sm disabled:opacity-30 disabled:pointer-events-none">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Navigation & Slide Indicators -->
+                <div class="w-full max-w-[440px] flex items-center justify-between mt-4 px-1">
+                    <button id="prevBtnMobile" type="button" aria-label="Slide sebelumnya"
+                        class="sm:hidden flex items-center justify-center w-10 h-10 bg-paper text-cobalt border border-cobalt/35 rounded-sm active:bg-cobalt active:text-cream disabled:opacity-30">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+
+                    <div id="indicators" class="flex items-center justify-center gap-2 mx-auto"></div>
+
+                    <button id="nextBtnMobile" type="button" aria-label="Slide berikutnya"
+                        class="sm:hidden flex items-center justify-center w-10 h-10 bg-paper text-cobalt border border-cobalt/35 rounded-sm active:bg-cobalt active:text-cream disabled:opacity-30">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+
+                <p class="mt-3 text-xs font-medium text-muted text-center">
+                    Geser kiri/kanan untuk ganti slide • Klik <span class="font-bold text-cobalt">tombol harga</span> untuk pesan WA
+                </p>
+            </div>
+
+            <!-- Grid View Container (Poster) -->
+            <div id="gridContainer" class="hidden w-full">
+                <div id="gridMount" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center items-start"></div>
+            </div>
+        </section>
+
+        <!-- Editorial Footer -->
+        <footer class="mt-10 sm:mt-14 pt-6 border-t border-cobalt/25 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-serif italic font-bold text-cobalt text-2xl leading-none">Aplikasi Premium <span class="text-terracotta">by ponpon</span></p>
+                <p class="text-xs text-muted mt-1.5">Small Prices · Good Upgrades · Affordable, clean, ready to order.</p>
+            </div>
+            <div class="flex items-center gap-2">
+                <button id="footerCopyWaBtn" type="button"
+                    class="px-3.5 py-2 bg-paper hover:bg-creamdark text-cobalt border border-cobalt/30 rounded-sm text-xs font-bold uppercase tracking-[0.1em] transition-colors">
+                    Salin 089512402112
+                </button>
+                <a id="footerWaBtn" href="#" target="_blank" rel="noopener noreferrer"
+                    class="px-4 py-2 bg-cobalt hover:bg-cobaltdeep text-cream rounded-sm text-xs font-bold uppercase tracking-[0.1em] transition-colors">
+                    Chat WA ↗
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Mobile Sticky Bottom Action Bar -->
+    <div id="mobileBottomBar" class="sm:hidden fixed bottom-0 inset-x-0 z-30 bg-paper/95 backdrop-blur-md border-t border-cobalt/20 px-3.5 pt-2.5 pb-safe shadow-[0_-8px_24px_-12px_rgba(0,48,117,0.3)]">
+        <div class="flex items-center gap-2">
+            <button id="mobileCartBarBtn" type="button"
+                class="flex-1 flex items-center justify-between px-3.5 h-11 bg-cream border border-cobalt/35 text-cobalt rounded-sm text-xs font-bold active:scale-[0.98] transition-transform">
+                <span class="flex items-center gap-1.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                    <span id="mobileCartLabel">Keranjang (0)</span>
+                </span>
+                <span id="mobileCartTotal" class="font-display tracking-wide text-terracotta">Rp0</span>
+            </button>
+            <a id="mobileWaBarBtn" href="#" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 px-4 h-11 bg-cobalt text-cream rounded-sm text-xs font-bold uppercase tracking-[0.08em] active:scale-[0.98] transition-transform shrink-0">
+                <span>Order WA</span>
+                <span>↗</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Scroll To Top Button (Desktop & Mobile) -->
+    <button id="scrollTopBtn" type="button" aria-label="Kembali ke atas"
+        class="fixed right-4 bottom-20 sm:bottom-6 z-30 w-10 h-10 bg-paper/95 hover:bg-cobalt hover:text-cream text-cobalt border border-cobalt/30 rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-200">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- Order Basket Drawer / Bottom Sheet -->
+    <div id="cartDrawerBackdrop" class="hidden fixed inset-0 z-50 bg-ink/50 backdrop-blur-[2px] flex items-end sm:items-stretch sm:justify-end">
+        <aside id="cartDrawerPanel" role="dialog" aria-modal="true" aria-label="Keranjang Pesanan"
+            class="drawer-panel w-full sm:max-w-md bg-paper border-t sm:border-t-0 sm:border-l border-cobalt/25 shadow-2xl flex flex-col max-h-[86vh] sm:max-h-full rounded-t-xl sm:rounded-none">
+            <!-- Drawer Header -->
+            <div class="px-5 py-4 border-b border-cobalt/20 flex items-center justify-between shrink-0 bg-cream">
+                <div>
+                    <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-terracotta">Checkout WhatsApp</p>
+                    <h2 class="font-display text-cobalt text-xl tracking-wide uppercase leading-none mt-0.5">Keranjang Pesanan</h2>
+                </div>
+                <button id="closeCartBtn" type="button" aria-label="Tutup keranjang"
+                    class="w-9 h-9 flex items-center justify-center border border-cobalt/25 bg-paper hover:bg-cobalt hover:text-cream text-cobalt rounded-sm transition-colors">
+                    ✕
+                </button>
+            </div>
+
+            <!-- Drawer Body -->
+            <div id="cartItemsMount" class="flex-1 overflow-y-auto px-5 py-4 space-y-3"></div>
+
+            <!-- Drawer Footer -->
+            <div class="px-5 pt-3.5 pb-safe sm:pb-5 border-t border-cobalt/20 bg-cream shrink-0 space-y-3">
+                <div>
+                    <label for="orderNoteInput" class="block text-[10.5px] font-bold uppercase tracking-[0.14em] text-muted mb-1">Catatan / Email Invite (Opsional)</label>
+                    <input id="orderNoteInput" type="text" placeholder="Contoh: email untuk Gemini AI / YouTube"
+                        class="w-full h-10 px-3 bg-paper border border-cobalt/25 focus:border-cobalt focus:outline-none rounded-sm text-sm text-ink placeholder:text-muted/70" />
+                </div>
+
+                <div class="flex items-baseline justify-between pt-1">
+                    <span class="text-xs font-bold uppercase tracking-[0.12em] text-muted">Estimasi Total</span>
+                    <span id="cartTotalPrice" class="font-display text-cobalt text-2xl tracking-wide">Rp0</span>
+                </div>
+
+                <div class="grid grid-cols-1 gap-2">
+                    <a id="checkoutWaBtn" href="#" target="_blank" rel="noopener noreferrer"
+                        class="w-full h-11 bg-cobalt hover:bg-cobaltdeep text-cream rounded-sm text-xs font-bold uppercase tracking-[0.12em] flex items-center justify-center gap-2 transition-colors">
+                        <span>Kirim Pesanan via WhatsApp</span>
+                        <span>↗</span>
+                    </a>
+                    <div class="flex items-center gap-2">
+                        <button id="copyOrderBtn" type="button"
+                            class="flex-1 h-9 bg-paper hover:bg-creamdark text-cobalt border border-cobalt/30 rounded-sm text-[11px] font-bold uppercase tracking-[0.08em] transition-colors">
+                            Salin Format Order
+                        </button>
+                        <button id="clearCartBtn" type="button"
+                            class="h-9 px-3 bg-paper hover:bg-terracotta hover:text-cream text-terracotta border border-terracotta/35 rounded-sm text-[11px] font-bold uppercase tracking-[0.08em] transition-colors">
+                            Hapus Semua
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status" aria-live="polite"
+        class="fixed top-20 left-1/2 -translate-x-1/2 z-[60] max-w-[90vw] text-center bg-cobaltdeep text-cream px-5 py-2.5 text-xs font-bold uppercase tracking-[0.1em] shadow-xl rounded-sm opacity-0 pointer-events-none transition-all duration-250 -translate-y-2 border border-cream/25">
+        Pesan disalin
+    </div>
+
+    <script>
+        const WA_DISPLAY = '089512402112';
+        const WA_INTL = '6289512402112';
+
+        // ---------- ICON HELPERS ----------
+        function getFaviconUrl(domain) {
+            return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`;
+        }
+
+        function getFallbackIconUrl(domain) {
+            return `https://icons.duckduckgo.com/ip3/${encodeURIComponent(domain)}.ico`;
+        }
+
+        function getMonogram(name) {
+            return name.replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase() || 'AP';
+        }
+
+        function handleIconError(img, fallbackUrl, label) {
+            if (!img.dataset.fb) {
+                img.dataset.fb = '1';
+                img.src = fallbackUrl;
+                return;
+            }
+            const parent = img.parentElement;
+            if (parent) {
+                parent.innerHTML = `<span class="text-[11px] font-display text-cobalt tracking-wide">${label}</span>`;
+            }
+        }
+
+        function renderAppIcons(domains, appName, sizeClass = 'w-9 h-9 rounded-md') {
+            const label = getMonogram(appName);
+            if (domains.length > 1) {
+                return `
+                    <div class="flex items-center -space-x-2 shrink-0">
+                        ${domains.map((domain, idx) => `
+                            <div class="${sizeClass} app-icon-frame overflow-hidden flex items-center justify-center bg-white" style="z-index:${10 - idx}">
+                                <img
+                                    src="${getFaviconUrl(domain)}"
+                                    onerror="handleIconError(this, '${getFallbackIconUrl(domain)}', '${label}')"
+                                    alt="Ikon ${appName}"
+                                    loading="lazy" referrerpolicy="no-referrer"
+                                    class="w-full h-full object-contain p-1"
+                                />
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            }
+            const domain = domains[0];
+            return `
+                <div class="${sizeClass} app-icon-frame overflow-hidden flex items-center justify-center bg-white shrink-0">
+                    <img
+                        src="${getFaviconUrl(domain)}"
+                        onerror="handleIconError(this, '${getFallbackIconUrl(domain)}', '${label}')"
+                        alt="Ikon ${appName}"
+                        loading="lazy" referrerpolicy="no-referrer"
+                        class="w-full h-full object-contain p-1"
+                    />
+                </div>
+            `;
+        }
+
+        // ---------- PRICE / WA HELPERS ----------
+        function parsePrice(priceStr) {
+            return parseInt(String(priceStr).replace(/\./g, ''), 10) || 0;
+        }
+
+        function formatRupiah(num) {
+            return 'Rp' + Number(num || 0).toLocaleString('id-ID');
+        }
+
+        function buildWaOrderUrl(appName, planTitle, planDetail, price) {
+            const detailText = planDetail ? ` (${planDetail})` : '';
+            const message = `Halo ponpon, saya mau pesan:\n• ${appName}\n• ${planTitle}${detailText}\n• Harga: Rp${price}\n\nApakah masih ready?`;
+            return `https://wa.me/${WA_INTL}?text=${encodeURIComponent(message)}`;
+        }
+
+        function buildWaDirectUrl() {
+            const message = 'Halo ponpon, saya mau tanya / pesan aplikasi premium.';
+            return `https://wa.me/${WA_INTL}?text=${encodeURIComponent(message)}`;
+        }
+
+        function slugify(str) {
+            return String(str).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        }
+
+        function planKey(appName, planTitle, planDetail, price) {
+            return `${appName}__${planTitle}__${planDetail || ''}__${price}`;
+        }
+
+        // ---------- COMPLETE CATALOG DATA (PRESERVED 100% FROM ORIGINAL) ----------
+        const slidesData = [
+            {
+                id: 1,
+                type: 'cover',
+                brand: 'Ponpon Digital',
+                kicker: 'KATALOG RESMI',
+                subtitle: 'Small Prices · Good Upgrades',
+                taglineLeft: ['Best Apps', 'Fast Process', 'Ready Daily'],
+                note: 'No SS no Garansi.',
+                footerLine: 'Affordable, clean, ready to order.'
+            },
+            {
+                id: 2,
+                type: 'list',
+                kicker: 'PART 01',
+                category: 'Musik & Streaming Film',
+                shortCat: 'Musik & Film',
+                items: [
+                    {
+                        name: 'APPLE MUSIC',
+                        domains: ['music.apple.com'],
+                        plans: [
+                            { title: 'FAMHEAD 1 BULAN', price: '18.000', detail: 'akun dr seller' },
+                            { title: 'VIA INVITE 1 BULAN', price: '13.000', detail: 'android / ios' }
+                        ]
+                    },
+                    {
+                        name: 'SPOTIFY',
+                        domains: ['spotify.com'],
+                        plans: [
+                            { title: 'INDPLAN 1 BULAN', price: '23.000', detail: 'akun dr seller' }
+                        ]
+                    },
+                    {
+                        name: 'YOUTUBE',
+                        domains: ['youtube.com'],
+                        plans: [
+                            { title: 'PREMIUM 1 BULAN', price: '13.000', detail: 'via invite' },
+                            { title: 'FAMHEAD', price: '15.000', detail: 'bisa invite 5 orang' }
+                        ]
+                    },
+                    {
+                        name: 'NETFLIX',
+                        domains: ['netflix.com'],
+                        plans: [
+                            { title: '7 HARI', price: '18.000' },
+                            { title: '1U 1 BULAN', price: '33.000' },
+                            { title: '2U 1 BULAN', price: '25.000' },
+                            { title: 'SEMIPRIVATE', price: '35.000' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 3,
+                type: 'list',
+                kicker: 'PART 02',
+                category: 'Streaming Film & Drakor',
+                shortCat: 'Drakor & Film',
+                items: [
+                    {
+                        name: 'DISNEY+',
+                        sub: 'Plan premium bukan standar',
+                        domains: ['disneyplus.com'],
+                        plans: [
+                            { title: '1P 1 MINGGU', price: '15.000', detail: 'disney (8u)' },
+                            { title: '1P 1 BULAN', price: '20.000', detail: 'disney (8u)' },
+                            { title: '1P 1 BULAN', price: '23.000', detail: 'disney (8u) • gaakan limit' },
+                            { title: '1P 5 BULAN', price: '55.000', detail: 'tanpa ganti akun' }
+                        ]
+                    },
+                    {
+                        name: 'HBO MAX',
+                        domains: ['max.com'],
+                        plans: [
+                            { title: '1 BULAN SHARING', price: '20.000', detail: 'plan basic 3u' },
+                            { title: '1 BULAN ULTIMATE', price: '23.000', detail: 'plan ultimate' }
+                        ]
+                    },
+                    {
+                        name: 'PRIME VIDEO',
+                        domains: ['primevideo.com'],
+                        plans: [
+                            { title: 'SHARING 1 BULAN', price: '12.000', detail: '4u' },
+                            { title: 'PRIVATE 1 BULAN', price: '17.000', detail: 'akun dr seller' }
+                        ]
+                    },
+                    {
+                        name: 'VIDIO',
+                        sub: 'Vidio premium plan platinum',
+                        domains: ['vidio.com'],
+                        plans: [
+                            { title: 'MOBILE PRIVATE 1 BULAN', price: '32.000' },
+                            { title: 'MOBILE SHARING 1 BULAN', price: '20.000' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 4,
+                type: 'list',
+                kicker: 'PART 03',
+                category: 'Anime, Drachin & Streaming',
+                shortCat: 'Anime & Drachin',
+                compact: true,
+                items: [
+                    {
+                        name: 'BSTATION',
+                        domains: ['bilibili.tv'],
+                        plans: [
+                            { title: 'SHARING 1 BULAN', price: '15.000' }
+                        ]
+                    },
+                    {
+                        name: 'DRAMABOX',
+                        domains: ['dramabox.com'],
+                        plans: [
+                            { title: 'SHARING 1 BULAN', price: '23.000' }
+                        ]
+                    },
+                    {
+                        name: 'IQIYI',
+                        sub: 'Premium',
+                        domains: ['iq.com'],
+                        plans: [
+                            { title: 'PRIVATE 1 BULAN', price: '28.000', detail: 'bisa akun email pribadi' },
+                            { title: 'SHARING 1 BULAN', price: '15.000', detail: 'akun dr seller' }
+                        ]
+                    },
+                    {
+                        name: 'LOKLOK',
+                        domains: ['loklok.com'],
+                        plans: [
+                            { title: '1 BULAN PRIVATE', price: '38.000' },
+                            { title: '1 BULAN BASIC SHARING', price: '21.000' },
+                            { title: '1 BULAN STANDART SHARING', price: '25.000' }
+                        ]
+                    },
+                    {
+                        name: 'VIU',
+                        sub: 'Private bukan sharing',
+                        domains: ['viu.com'],
+                        plans: [
+                            { title: '1 TAHUN', price: '10.000', detail: 'garansi 6 bulan' },
+                            { title: 'LIFETIME', price: '10.000', detail: 'garansi 6 bulan' }
+                        ]
+                    },
+                    {
+                        name: 'WETV',
+                        domains: ['wetv.vip'],
+                        plans: [
+                            { title: 'SHARING 1 BULAN', price: '15.000', detail: '6u' },
+                            { title: 'PRIVATE 1 BULAN', price: '24.000' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 5,
+                type: 'list',
+                kicker: 'PART 04',
+                category: 'Editing Foto & Video',
+                shortCat: 'Editing',
+                compact: true,
+                items: [
+                    {
+                        name: 'CANVA',
+                        domains: ['canva.com'],
+                        plans: [
+                            { title: '1 BULAN', price: '7.000' },
+                            { title: '6 BULAN', price: '10.000', detail: 'garansi 3 bulan' },
+                            { title: '1 TAHUN', price: '13.000', detail: 'garansi 6 bulan' },
+                            { title: 'LIFETIME', price: '17.000', detail: 'garansi 6 bulan' }
+                        ]
+                    },
+                    {
+                        name: 'CAPCUT — PRIVATE',
+                        domains: ['capcut.com'],
+                        plans: [
+                            { title: '7 HARI PRIVATE', price: '15.000' },
+                            { title: '7 HARI PRIVATE PRO', price: '22.000', detail: 'indplan (login 2 dev)' },
+                            { title: '1 BULAN PRIVATE', price: '30.000' },
+                            { title: '1 BULAN PRIVATE PRO', price: '37.000', detail: 'indplan (login 2 dev)' },
+                            { title: '1 BULAN SHARING', price: '22.000' }
+                        ]
+                    },
+                    {
+                        name: 'DAZZCAM',
+                        sub: 'Dazzcam pro khusus iOS (Android belum bisa)',
+                        domains: ['dazzcam.org'],
+                        plans: [
+                            { title: 'LIFETIME', price: '17.000' }
+                        ]
+                    },
+                    {
+                        name: 'MEITU / WINK / REMIN PRO',
+                        sub: 'Android / iPhone (kecuali Remin)',
+                        domains: ['meitu.com', 'wink.ai', 'remini.ai'],
+                        plans: [
+                            { title: 'MEITU 7 HARI', price: '13.000', detail: 'Android / iPhone' },
+                            { title: 'WINK 7 HARI', price: '13.000', detail: 'Android / iPhone' },
+                            { title: 'REMIN PRO 7 HARI', price: '13.000' }
+                        ]
+                    }
+                ]
+            },
+            {
+                id: 6,
+                type: 'list',
+                kicker: 'PART 05',
+                category: 'AI, Produktivitas & Lainnya',
+                shortCat: 'AI & Lainnya',
+                showNote: true,
+                items: [
+                    {
+                        name: 'CHATGPT PREMIUM',
+                        domains: ['chatgpt.com'],
+                        plans: [
+                            { title: 'GO SHARING 1 BULAN', price: '23.000', detail: 'akun dr seller' },
+                            { title: 'PLUS SHARING 1 BULAN', price: '28.000', detail: 'akun dr seller' }
+                        ]
+                    },
+                    {
+                        name: 'GEMINI AI',
+                        domains: ['gemini.google.com'],
+                        plans: [
+                            { title: '1 BULAN', price: '13.000', detail: 'invite email pribadi' },
+                            { title: '1 TAHUN', price: '18.000', detail: 'invite email pribadi • garansi 1 bulan' }
+                        ]
+                    },
+                    {
+                        name: 'GTC',
+                        domains: ['getcontact.com'],
+                        plans: [
+                            { title: 'PREMIUM 1 BULAN', price: '17.000' }
+                        ]
+                    },
+                    {
+                        name: 'ZOOM (PRO)',
+                        domains: ['zoom.us'],
+                        plans: [
+                            { title: '14 HARI', price: '15.000', detail: '100 peserta • akun dr seller' }
+                        ]
+                    },
+                    {
+                        name: 'MELOLO',
+                        domains: ['melolo.org'],
+                        plans: [
+                            { title: '1 BULAN SHARING', price: '18.000' }
+                        ]
+                    }
+                ]
+            }
+        ];
+
+        const categories = slidesData.filter(s => s.type === 'list');
+        const allApps = categories.flatMap(cat =>
+            cat.items.map(item => ({
+                ...item,
+                slug: slugify(item.name),
+                categoryId: cat.id,
+                categoryName: cat.category,
+                shortCat: cat.shortCat,
+                minPrice: Math.min(...item.plans.map(p => parsePrice(p.price)))
+            }))
+        );
+
+        const POPULAR_NAMES = ['NETFLIX', 'SPOTIFY', 'YOUTUBE', 'DISNEY+', 'CANVA', 'CAPCUT — PRIVATE', 'CHATGPT PREMIUM', 'GEMINI AI'];
+
+        // ---------- APP STATE ----------
+        let activeMode = 'catalog'; // 'catalog' | 'poster'
+        let selectedCategoryId = 'all';
+        let searchQuery = '';
+        let currentSlideIndex = 0;
+        let isPosterGridView = false;
+        let cart = [];
+
+        try {
+            const saved = localStorage.getItem('ponpon_cart_v1');
+            if (saved) cart = JSON.parse(saved) || [];
+        } catch (e) {
+            cart = [];
+        }
+
+        function saveCart() {
+            try {
+                localStorage.setItem('ponpon_cart_v1', JSON.stringify(cart));
+            } catch (e) {}
+        }
+
+        // ---------- DOM REFS ----------
+        const catalogView = document.getElementById('catalogView');
+        const posterView = document.getElementById('posterView');
+        const modeCatalogBtn = document.getElementById('modeCatalogBtn');
+        const modePosterBtn = document.getElementById('modePosterBtn');
+
+        const popularAppsGrid = document.getElementById('popularAppsGrid');
+        const categoryChips = document.getElementById('categoryChips');
+        const searchInput = document.getElementById('searchInput');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+        const catalogGrid = document.getElementById('catalogGrid');
+        const emptyState = document.getElementById('emptyState');
+        const resetFilterBtn = document.getElementById('resetFilterBtn');
+        const resultCountText = document.getElementById('resultCountText');
+        const resultCountMobile = document.getElementById('resultCountMobile');
+
+        const activeSlideMount = document.getElementById('activeSlideMount');
+        const indicatorsMount = document.getElementById('indicators');
+        const gridMount = document.getElementById('gridMount');
+        const carouselContainer = document.getElementById('carouselContainer');
+        const gridContainer = document.getElementById('gridContainer');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtnMobile = document.getElementById('prevBtnMobile');
+        const nextBtnMobile = document.getElementById('nextBtnMobile');
+        const toggleGridBtn = document.getElementById('toggleGridBtn');
+        const toggleGridText = document.getElementById('toggleGridText');
+
+        const openCartBtn = document.getElementById('openCartBtn');
+        const mobileCartBarBtn = document.getElementById('mobileCartBarBtn');
+        const cartDrawerBackdrop = document.getElementById('cartDrawerBackdrop');
+        const closeCartBtn = document.getElementById('closeCartBtn');
+        const cartItemsMount = document.getElementById('cartItemsMount');
+        const cartCountBadge = document.getElementById('cartCountBadge');
+        const mobileCartLabel = document.getElementById('mobileCartLabel');
+        const mobileCartTotal = document.getElementById('mobileCartTotal');
+        const cartTotalPrice = document.getElementById('cartTotalPrice');
+        const checkoutWaBtn = document.getElementById('checkoutWaBtn');
+        const copyOrderBtn = document.getElementById('copyOrderBtn');
+        const clearCartBtn = document.getElementById('clearCartBtn');
+        const orderNoteInput = document.getElementById('orderNoteInput');
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+        const toast = document.getElementById('toast');
+
+        // Wire static WA links
+        const directWaUrl = buildWaDirectUrl();
+        document.getElementById('heroWaBtn').href = directWaUrl;
+        document.getElementById('footerWaBtn').href = directWaUrl;
+        document.getElementById('mobileWaBarBtn').href = directWaUrl;
+
+        // ---------- TOAST & COPY ----------
+        let toastTimer = null;
+        function showToast(msg) {
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0', '-translate-y-2', 'pointer-events-none');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('opacity-0', '-translate-y-2', 'pointer-events-none');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 2200);
+        }
+
+        async function copyText(text, successMsg) {
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(text);
+                    showToast(successMsg);
+                    return;
+                }
+            } catch (e) {}
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            temp.style.position = 'fixed';
+            temp.style.opacity = '0';
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                showToast(successMsg);
+            } catch (e) {
+                showToast(`WA: ${WA_DISPLAY}`);
+            }
+            document.body.removeChild(temp);
+        }
+
+        document.getElementById('heroCopyWaBtn').addEventListener('click', () => {
+            copyText(WA_DISPLAY, `Nomor WA ${WA_DISPLAY} berhasil disalin`);
+        });
+        document.getElementById('footerCopyWaBtn').addEventListener('click', () => {
+            copyText(WA_DISPLAY, `Nomor WA ${WA_DISPLAY} berhasil disalin`);
+        });
+
+        // ---------- MODE SWITCHING ----------
+        function setMode(mode) {
+            activeMode = mode;
+            if (mode === 'catalog') {
+                catalogView.classList.remove('hidden');
+                posterView.classList.add('hidden');
+                posterView.classList.remove('flex');
+                modeCatalogBtn.className = 'px-2.5 sm:px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] rounded-[2px] transition-all bg-cobalt text-cream';
+                modePosterBtn.className = 'px-2.5 sm:px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] rounded-[2px] transition-all text-cobalt hover:bg-cream/70';
+                modeCatalogBtn.setAttribute('aria-selected', 'true');
+                modePosterBtn.setAttribute('aria-selected', 'false');
+            } else {
+                catalogView.classList.add('hidden');
+                posterView.classList.remove('hidden');
+                posterView.classList.add('flex');
+                modePosterBtn.className = 'px-2.5 sm:px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] rounded-[2px] transition-all bg-cobalt text-cream';
+                modeCatalogBtn.className = 'px-2.5 sm:px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.08em] rounded-[2px] transition-all text-cobalt hover:bg-cream/70';
+                modePosterBtn.setAttribute('aria-selected', 'true');
+                modeCatalogBtn.setAttribute('aria-selected', 'false');
+                if (isPosterGridView) renderPosterGrid();
+                else updateCarousel();
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        modeCatalogBtn.addEventListener('click', () => setMode('catalog'));
+        modePosterBtn.addEventListener('click', () => setMode('poster'));
+        document.getElementById('heroPosterBtn').addEventListener('click', () => setMode('poster'));
+
+        // ---------- POPULAR APPS QUICK JUMP ----------
+        function renderPopularApps() {
+            const items = POPULAR_NAMES.map(name => allApps.find(a => a.name === name)).filter(Boolean);
+            popularAppsGrid.innerHTML = items.map(app => {
+                const shortName = app.name.replace(' — PRIVATE', '').replace(' PREMIUM', '');
+                return `
+                    <button type="button" data-jump-slug="${app.slug}"
+                        class="group flex flex-col items-center gap-1.5 p-2 bg-cream/75 hover:bg-cream border border-transparent hover:border-cobalt/30 rounded-sm transition-all active:scale-95">
+                        ${renderAppIcons(app.domains, app.name, 'w-8 h-8 rounded-md')}
+                        <span class="text-[10px] font-bold uppercase tracking-[0.04em] text-ink/85 group-hover:text-cobalt leading-tight text-center truncate w-full">${shortName}</span>
+                    </button>
+                `;
+            }).join('');
+
+            popularAppsGrid.querySelectorAll('[data-jump-slug]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const slug = btn.dataset.jumpSlug;
+                    selectedCategoryId = 'all';
+                    searchQuery = '';
+                    searchInput.value = '';
+                    clearSearchBtn.classList.add('hidden');
+                    renderCategoryChips();
+                    renderCatalog();
+                    requestAnimationFrame(() => {
+                        const card = document.getElementById(`app-${slug}`);
+                        if (card) {
+                            const y = card.getBoundingClientRect().top + window.scrollY - 82;
+                            window.scrollTo({ top: y, behavior: 'smooth' });
+                            card.classList.remove('card-highlight');
+                            void card.offsetWidth;
+                            card.classList.add('card-highlight');
+                        }
+                    });
+                });
+            });
+        }
+
+        // ---------- CATEGORY CHIPS ----------
+        function renderCategoryChips() {
+            const chipData = [
+                { id: 'all', label: `Semua (${allApps.length})` },
+                ...categories.map(c => ({ id: String(c.id), label: `${c.shortCat} (${c.items.length})` }))
+            ];
+            categoryChips.innerHTML = chipData.map(chip => `
+                <button type="button" data-cat-id="${chip.id}"
+                    class="chip-btn px-3.5 py-2 rounded-sm text-xs font-bold uppercase tracking-[0.08em] ${String(selectedCategoryId) === chip.id ? 'active' : ''}">
+                    ${chip.label}
+                </button>
+            `).join('');
+
+            categoryChips.querySelectorAll('[data-cat-id]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    selectedCategoryId = btn.dataset.catId;
+                    renderCategoryChips();
+                    renderCatalog();
+                });
+            });
+        }
+
+        // ---------- CATALOG GRID RENDER ----------
+        function getFilteredApps() {
+            const q = searchQuery.trim().toLowerCase();
+            return allApps.filter(app => {
+                if (selectedCategoryId !== 'all' && String(app.categoryId) !== String(selectedCategoryId)) {
+                    return false;
+                }
+                if (!q) return true;
+                const haystack = [
+                    app.name,
+                    app.sub || '',
+                    app.categoryName,
+                    app.shortCat,
+                    ...app.plans.map(p => `${p.title} ${p.detail || ''} ${p.price}`)
+                ].join(' ').toLowerCase();
+                return haystack.includes(q);
+            });
+        }
+
+        function isItemInCart(key) {
+            return cart.some(item => item.key === key);
+        }
+
+        function renderCatalog() {
+            const filtered = getFilteredApps();
+            const countLabel = `${filtered.length} Aplikasi`;
+            resultCountText.textContent = countLabel;
+            resultCountMobile.textContent = countLabel;
+
+            if (filtered.length === 0) {
+                catalogGrid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+            emptyState.classList.add('hidden');
+
+            catalogGrid.innerHTML = filtered.map(app => {
+                const plansHTML = app.plans.map(plan => {
+                    const key = planKey(app.name, plan.title, plan.detail || '', plan.price);
+                    const inCart = isItemInCart(key);
+                    const waUrl = buildWaOrderUrl(app.name, plan.title, plan.detail || '', plan.price);
+                    return `
+                        <div class="flex items-center justify-between gap-2 py-2 border-t rule-cobalt first:border-t-0 first:pt-0 last:pb-0">
+                            <div class="min-w-0 flex-1 pr-1">
+                                <p class="text-[12.5px] font-bold text-ink leading-snug uppercase tracking-[0.02em]">
+                                    ${plan.title}
+                                </p>
+                                ${plan.detail ? `
+                                    <p class="font-serif italic text-[13.5px] text-muted leading-tight mt-0.5">
+                                        ${plan.detail}
+                                    </p>
+                                ` : ''}
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button
+                                    type="button"
+                                    data-add-key="${encodeURIComponent(key)}"
+                                    data-app="${encodeURIComponent(app.name)}"
+                                    data-title="${encodeURIComponent(plan.title)}"
+                                    data-detail="${encodeURIComponent(plan.detail || '')}"
+                                    data-price="${encodeURIComponent(plan.price)}"
+                                    aria-label="${inCart ? 'Sudah di keranjang' : 'Tambah ke keranjang'}"
+                                    title="${inCart ? 'Tambah lagi ke keranjang' : 'Tambah ke keranjang'}"
+                                    class="cart-add-btn ${inCart ? 'added' : ''} w-9 h-9 rounded-sm flex items-center justify-center text-sm font-bold active:scale-95">
+                                    ${inCart ? '✓' : '+'}
+                                </button>
+                                <a
+                                    href="${waUrl}"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    title="Pesan ${app.name} - ${plan.title} (Rp${plan.price}) via WhatsApp"
+                                    class="price-btn inline-flex items-center justify-center gap-1 min-w-[82px] h-9 px-2.5 rounded-sm text-xs font-bold tracking-[0.03em] whitespace-nowrap">
+                                    <span>${plan.price}</span>
+                                    <span aria-hidden="true" class="text-[10px] opacity-80">↗</span>
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                return `
+                    <article id="app-${app.slug}" class="catalog-card rounded-sm p-4 sm:p-5 flex flex-col">
+                        <!-- Card Header -->
+                        <div class="flex items-start justify-between gap-2.5 pb-3 border-b border-cobalt/20">
+                            <div class="flex items-center gap-3 min-w-0">
+                                ${renderAppIcons(app.domains, app.name, 'w-10 h-10 rounded-lg')}
+                                <div class="min-w-0">
+                                    <h3 class="font-display text-cobalt text-[1.28rem] tracking-[0.025em] leading-none uppercase truncate">
+                                        ${app.name}
+                                    </h3>
+                                    ${app.sub ? `
+                                        <p class="font-serif italic text-terracotta text-[13px] leading-tight mt-1">
+                                            ${app.sub}
+                                        </p>
+                                    ` : `
+                                        <p class="text-[10.5px] font-bold uppercase tracking-[0.12em] text-muted mt-1">
+                                            ${app.shortCat}
+                                        </p>
+                                    `}
+                                </div>
+                            </div>
+                            <span class="px-2 py-0.5 bg-cream border border-cobalt/15 rounded-sm text-[10px] font-bold uppercase tracking-[0.06em] text-cobalt shrink-0">
+                                dr ${app.minPrice.toLocaleString('id-ID')}
+                            </span>
+                        </div>
+
+                        <!-- Plans List -->
+                        <div class="pt-3 flex-1 flex flex-col justify-center">
+                            ${plansHTML}
+                        </div>
+                    </article>
+                `;
+            }).join('');
+
+            catalogGrid.querySelectorAll('[data-add-key]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const key = decodeURIComponent(btn.dataset.addKey);
+                    const appName = decodeURIComponent(btn.dataset.app);
+                    const title = decodeURIComponent(btn.dataset.title);
+                    const detail = decodeURIComponent(btn.dataset.detail);
+                    const price = decodeURIComponent(btn.dataset.price);
+                    addToCart({ key, appName, title, detail, price });
+                });
+            });
+        }
+
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            if (searchQuery.trim().length > 0) {
+                clearSearchBtn.classList.remove('hidden');
+                clearSearchBtn.classList.add('flex');
+            } else {
+                clearSearchBtn.classList.add('hidden');
+                clearSearchBtn.classList.remove('flex');
+            }
+            renderCatalog();
+        });
+
+        clearSearchBtn.addEventListener('click', () => {
+            searchQuery = '';
+            searchInput.value = '';
+            clearSearchBtn.classList.add('hidden');
+            clearSearchBtn.classList.remove('flex');
+            renderCatalog();
+            searchInput.focus();
+        });
+
+        resetFilterBtn.addEventListener('click', () => {
+            searchQuery = '';
+            searchInput.value = '';
+            selectedCategoryId = 'all';
+            clearSearchBtn.classList.add('hidden');
+            clearSearchBtn.classList.remove('flex');
+            renderCategoryChips();
+            renderCatalog();
+        });
+
+        // ---------- CART LOGIC ----------
+        function addToCart({ key, appName, title, detail, price }) {
+            const existing = cart.find(i => i.key === key);
+            if (existing) {
+                existing.qty += 1;
+                showToast(`Jumlah ${appName} ditambah (${existing.qty}x)`);
+            } else {
+                cart.push({ key, appName, title, detail, price, unitPrice: parsePrice(price), qty: 1 });
+                showToast(`Ditambah ke keranjang: ${appName}`);
+            }
+            saveCart();
+            updateCartUI();
+            renderCatalog();
+        }
+
+        function updateCartQty(key, delta) {
+            const idx = cart.findIndex(i => i.key === key);
+            if (idx === -1) return;
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            saveCart();
+            updateCartUI();
+            renderCatalog();
+        }
+
+        function removeFromCart(key) {
+            cart = cart.filter(i => i.key !== key);
+            saveCart();
+            updateCartUI();
+            renderCatalog();
+        }
+
+        function buildCartMessage() {
+            if (cart.length === 0) return 'Halo ponpon, saya mau tanya / pesan aplikasi premium.';
+            const lines = cart.map((item, idx) => {
+                const detail = item.detail ? ` (${item.detail})` : '';
+                const subtotal = formatRupiah(item.unitPrice * item.qty);
+                return `${idx + 1}. ${item.appName} — ${item.title}${detail} x${item.qty} (${subtotal})`;
+            });
+            const total = cart.reduce((sum, i) => sum + i.unitPrice * i.qty, 0);
+            const note = orderNoteInput.value.trim();
+            let msg = `Halo ponpon, saya mau pesan:\n${lines.join('\n')}\n\nEstimasi Total: ${formatRupiah(total)}`;
+            if (note) msg += `\nCatatan / Email: ${note}`;
+            msg += '\n\nApakah semua masih ready?';
+            return msg;
+        }
+
+        function updateCartUI() {
+            const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+            const totalPrice = cart.reduce((s, i) => s + i.unitPrice * i.qty, 0);
+
+            if (totalQty > 0) {
+                cartCountBadge.textContent = totalQty;
+                cartCountBadge.classList.remove('hidden');
+            } else {
+                cartCountBadge.classList.add('hidden');
+            }
+
+            mobileCartLabel.textContent = `Keranjang (${totalQty})`;
+            mobileCartTotal.textContent = formatRupiah(totalPrice);
+            cartTotalPrice.textContent = formatRupiah(totalPrice);
+
+            const waMsgUrl = `https://wa.me/${WA_INTL}?text=${encodeURIComponent(buildCartMessage())}`;
+            checkoutWaBtn.href = waMsgUrl;
+
+            if (cart.length === 0) {
+                checkoutWaBtn.classList.add('opacity-50', 'pointer-events-none');
+                copyOrderBtn.disabled = true;
+                copyOrderBtn.classList.add('opacity-50');
+                clearCartBtn.disabled = true;
+                clearCartBtn.classList.add('opacity-50');
+                cartItemsMount.innerHTML = `
+                    <div class="py-12 text-center">
+                        <p class="font-display text-cobalt text-xl uppercase">Keranjang masih kosong</p>
+                        <p class="text-xs text-muted mt-1.5 leading-relaxed">Tap tombol <strong class="text-cobalt">+</strong> di samping harga paket buat kumpulkan beberapa pesanan sekaligus.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            checkoutWaBtn.classList.remove('opacity-50', 'pointer-events-none');
+            copyOrderBtn.disabled = false;
+            copyOrderBtn.classList.remove('opacity-50');
+            clearCartBtn.disabled = false;
+            clearCartBtn.classList.remove('opacity-50');
+
+            cartItemsMount.innerHTML = cart.map(item => `
+                <div class="p-3 bg-cream border border-cobalt/15 rounded-sm flex items-start justify-between gap-3">
+                    <div class="min-w-0 flex-1">
+                        <p class="font-display text-cobalt text-base leading-none uppercase truncate">${item.appName}</p>
+                        <p class="text-xs font-bold text-ink mt-1 uppercase">${item.title}</p>
+                        ${item.detail ? `<p class="font-serif italic text-[13px] text-muted leading-tight">${item.detail}</p>` : ''}
+                        <p class="text-xs font-bold text-terracotta mt-1.5">${formatRupiah(item.unitPrice * item.qty)}</p>
+                    </div>
+                    <div class="flex flex-col items-end gap-2 shrink-0">
+                        <button type="button" data-del-key="${encodeURIComponent(item.key)}" aria-label="Hapus item"
+                            class="text-[11px] text-muted hover:text-terracotta font-bold">Hapus</button>
+                        <div class="inline-flex items-center border border-cobalt/25 bg-paper rounded-sm">
+                            <button type="button" data-dec-key="${encodeURIComponent(item.key)}" aria-label="Kurangi"
+                                class="w-7 h-7 flex items-center justify-center text-cobalt font-bold hover:bg-cobalt hover:text-cream transition-colors">−</button>
+                            <span class="w-7 text-center text-xs font-bold text-ink">${item.qty}</span>
+                            <button type="button" data-inc-key="${encodeURIComponent(item.key)}" aria-label="Tambah"
+                                class="w-7 h-7 flex items-center justify-center text-cobalt font-bold hover:bg-cobalt hover:text-cream transition-colors">+</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            cartItemsMount.querySelectorAll('[data-dec-key]').forEach(btn => {
+                btn.addEventListener('click', () => updateCartQty(decodeURIComponent(btn.dataset.decKey), -1));
+            });
+            cartItemsMount.querySelectorAll('[data-inc-key]').forEach(btn => {
+                btn.addEventListener('click', () => updateCartQty(decodeURIComponent(btn.dataset.incKey), 1));
+            });
+            cartItemsMount.querySelectorAll('[data-del-key]').forEach(btn => {
+                btn.addEventListener('click', () => removeFromCart(decodeURIComponent(btn.dataset.delKey)));
+            });
+        }
+
+        function openCart() {
+            updateCartUI();
+            cartDrawerBackdrop.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCart() {
+            cartDrawerBackdrop.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        openCartBtn.addEventListener('click', openCart);
+        mobileCartBarBtn.addEventListener('click', openCart);
+        closeCartBtn.addEventListener('click', closeCart);
+        cartDrawerBackdrop.addEventListener('click', (e) => {
+            if (e.target === cartDrawerBackdrop) closeCart();
+        });
+        orderNoteInput.addEventListener('input', updateCartUI);
+        copyOrderBtn.addEventListener('click', () => {
+            copyText(buildCartMessage(), 'Format pesanan berhasil disalin');
+        });
+        clearCartBtn.addEventListener('click', () => {
+            cart = [];
+            saveCart();
+            updateCartUI();
+            renderCatalog();
+            showToast('Keranjang dikosongkan');
+        });
+
+        // ---------- POSTER SLIDES (ORIGINAL VINTAGE EDITORIAL DESIGN, UPGRADED) ----------
+        function renderSlideHTML(slide, totalSlides = 6) {
+            if (slide.type === 'cover') {
+                return `
+                    <article class="poster-card w-full min-h-[540px] sm:min-h-[560px] flex flex-col justify-between p-5 sm:p-7 animate-poster">
+                        <header class="flex items-start justify-between gap-4 pb-3 border-b rule-cobalt">
+                            <div>
+                                <p class="font-serif font-semibold text-cobalt text-[1.6rem] sm:text-[1.7rem] leading-none tracking-tight">${slide.brand}</p>
+                                <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/80 mt-1.5">${slide.subtitle}</p>
+                            </div>
+                            <div class="text-right shrink-0">
+                                <p class="text-[10px] font-bold uppercase tracking-[0.16em] text-terracotta">${slide.kicker}</p>
+                                <p class="text-[10px] font-semibold uppercase tracking-[0.12em] text-ink/80 mt-0.5">01 / 0${totalSlides}</p>
+                            </div>
+                        </header>
+
+                        <div class="my-auto py-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="font-serif italic text-terracotta text-[16px] leading-[1.18]">
+                                    <span class="block w-5 h-[1px] bg-ink/35 mb-2"></span>
+                                    ${slide.taglineLeft.map(line => `<span class="block">${line}</span>`).join('')}
+                                </div>
+                                <div class="grid grid-cols-3 gap-1.5 p-2 border rule-cobalt bg-paper/80 rounded-sm">
+                                    ${['spotify.com', 'netflix.com', 'youtube.com', 'canva.com', 'chatgpt.com', 'gemini.google.com'].map(d => `
+                                        <div class="w-8 h-8 app-icon-frame overflow-hidden bg-white flex items-center justify-center rounded-sm">
+                                            <img
+                                                src="${getFaviconUrl(d)}"
+                                                onerror="handleIconError(this, '${getFallbackIconUrl(d)}', '${d.slice(0, 2).toUpperCase()}')"
+                                                alt="${d}" referrerpolicy="no-referrer"
+                                                class="w-full h-full object-contain p-1"
+                                            />
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+
+                            <div class="select-none text-center sm:text-left">
+                                <h2 class="giant-type text-[3.8rem] sm:text-[4.8rem] tracking-tight">APLIKASI</h2>
+                                <h2 class="giant-type text-[3.8rem] sm:text-[4.8rem] tracking-tight mt-0.5">PREMIUM</h2>
+                            </div>
+
+                            <p class="font-serif italic font-semibold text-cobalt text-[1.35rem] sm:text-[1.42rem] leading-tight mt-3">
+                                ${slide.footerLine}
+                            </p>
+
+                            <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-ink/75 mt-2">
+                                MUSIK · STREAMING · EDITING · AI
+                            </p>
+                        </div>
+
+                        <footer class="pt-4 border-t rule-cobalt flex items-end justify-between gap-3">
+                            <div>
+                                <a href="${buildWaDirectUrl()}" target="_blank" rel="noopener noreferrer"
+                                   class="inline-flex items-center gap-2 px-4 py-2.5 bg-cobalt hover:bg-cobaltdeep text-cream text-[11px] font-bold uppercase tracking-[0.12em] rounded-sm transition-colors">
+                                    <span>Order WA</span>
+                                    <span class="font-normal opacity-80">→</span>
+                                </a>
+                                <p class="text-[10.5px] font-bold tracking-[0.12em] text-terracotta uppercase mt-2">
+                                    ${slide.note}
+                                </p>
+                            </div>
+
+                            <div class="cover-meta-rule pl-3 text-right">
+                                <p class="text-[11px] font-bold tracking-[0.12em] text-ink">${WA_DISPLAY}</p>
+                                <p class="text-[10px] font-semibold uppercase tracking-[0.12em] text-muted mt-0.5">Klik harga utk pesan</p>
+                                <p class="font-serif italic font-semibold text-terracotta text-[15.5px] leading-tight mt-1">by ponpon</p>
+                            </div>
+                        </footer>
+                    </article>
+                `;
+            }
+
+            const isCompact = slide.compact === true;
+            const appsHTML = slide.items.map((app, appIdx) => {
+                const plansHTML = app.plans.map(plan => {
+                    const waUrl = buildWaOrderUrl(app.name, plan.title, plan.detail || '', plan.price);
+                    return `
+                        <div class="flex items-start justify-between gap-2.5 ${isCompact ? 'py-0.5' : 'py-1'}">
+                            <div class="min-w-0 flex-1">
+                                <div class="flex items-baseline gap-1.5 leading-tight">
+                                    <span class="text-cobalt font-bold text-[10px]">—</span>
+                                    <span class="font-bold text-ink ${isCompact ? 'text-[11px]' : 'text-[11.5px]'} uppercase tracking-[0.03em]">${plan.title}</span>
+                                </div>
+                                ${plan.detail ? `
+                                    <p class="font-serif italic text-muted ${isCompact ? 'text-[12px] leading-tight' : 'text-[13px] leading-snug'} pl-3.5 mt-0.5">
+                                        ${plan.detail}
+                                    </p>
+                                ` : ''}
+                            </div>
+                            <a
+                                href="${waUrl}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                title="Pesan ${app.name} - ${plan.title} (Rp${plan.price}) via WhatsApp"
+                                class="price-btn shrink-0 inline-flex items-center gap-1 ${isCompact ? 'px-2.5 py-1 text-[11px]' : 'px-2.5 py-1 text-[11.5px]'} font-bold tracking-[0.03em] whitespace-nowrap rounded-[2px]">
+                                <span>${plan.price}</span>
+                                <span aria-hidden="true" class="text-[9px] opacity-75">↗</span>
+                            </a>
+                        </div>
+                    `;
+                }).join('');
+
+                return `
+                    <section class="${appIdx > 0 ? 'pt-2.5 border-t rule-cobalt' : ''}">
+                        <div class="flex items-center gap-2.5 mb-1">
+                            ${renderAppIcons(app.domains, app.name, isCompact ? 'w-6 h-6 rounded-md' : 'w-7 h-7 rounded-md')}
+                            <div class="min-w-0 flex-1">
+                                <h3 class="font-display text-cobalt ${isCompact ? 'text-[1.08rem]' : 'text-[1.2rem]'} tracking-[0.025em] leading-none uppercase truncate">
+                                    ${app.name}
+                                </h3>
+                                ${app.sub ? `
+                                    <p class="font-serif italic text-terracotta ${isCompact ? 'text-[11.5px]' : 'text-[12px]'} leading-tight mt-0.5 truncate">
+                                        ${app.sub}
+                                    </p>
+                                ` : ''}
+                            </div>
+                        </div>
+                        <div class="flex flex-col ${isCompact ? 'gap-0.5' : 'gap-1'} mt-1 pl-0.5">
+                            ${plansHTML}
+                        </div>
+                    </section>
+                `;
+            }).join('');
+
+            return `
+                <article class="poster-card w-full min-h-[540px] sm:min-h-[560px] flex flex-col justify-between p-5 sm:p-6 animate-poster">
+                    <header class="pb-2.5 border-b border-cobalt/35">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-terracotta">${slide.kicker} • PRICE LIST</p>
+                                <h2 class="giant-type text-[1.95rem] sm:text-[2.15rem] mt-1">APLIKASI PREMIUM</h2>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-[0.12em] text-cobalt border border-cobalt/30 px-2 py-0.5 bg-paper/75 shrink-0">
+                                0${slide.id} / 0${totalSlides}
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between mt-1">
+                            <p class="font-serif italic font-semibold text-ink/90 text-[15.5px] leading-tight">
+                                ${slide.category}
+                            </p>
+                            <span class="text-[10px] font-semibold uppercase tracking-[0.12em] text-muted">
+                                Tap harga → WA
+                            </span>
+                        </div>
+                    </header>
+
+                    <div class="flex-1 flex flex-col justify-center ${isCompact ? 'gap-2 py-2.5' : 'gap-2.5 py-3'}">
+                        ${appsHTML}
+                        ${slide.showNote ? `
+                            <div class="pt-2 border-t rule-cobalt flex items-center justify-between gap-2">
+                                <span class="text-[10px] font-bold uppercase tracking-[0.12em] text-terracotta">Catatan: No SS no Garansi.</span>
+                                <span class="font-serif italic text-muted text-[12.5px]">Ready stock harian</span>
+                            </div>
+                        ` : ''}
+                    </div>
+
+                    <footer class="pt-2.5 border-t border-cobalt/35 flex items-center justify-between gap-2">
+                        <a href="${buildWaDirectUrl()}" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-[0.12em] text-cobalt hover:text-terracotta transition-colors">
+                            <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+                            <span>WA: ${WA_DISPLAY}</span>
+                        </a>
+                        <span class="font-serif italic font-semibold text-terracotta text-[15px] leading-none">
+                            by ponpon
+                        </span>
+                    </footer>
+                </article>
+            `;
+        }
+
+        function updateCarousel() {
+            const slide = slidesData[currentSlideIndex];
+            activeSlideMount.innerHTML = renderSlideHTML(slide, slidesData.length);
+
+            indicatorsMount.innerHTML = slidesData.map((s, idx) => `
+                <button type="button" aria-label="Ke slide ${idx + 1}" data-slide-idx="${idx}"
+                    class="indicator-btn h-2 rounded-full transition-all duration-300 ${idx === currentSlideIndex ? 'w-8 bg-cobalt' : 'w-2 bg-cobalt/25 hover:bg-cobalt/55'}"></button>
+            `).join('');
+
+            indicatorsMount.querySelectorAll('.indicator-btn').forEach(btn => {
+                btn.addEventListener('click', () => goToSlide(Number(btn.dataset.slideIdx)));
+            });
+
+            prevBtn.disabled = currentSlideIndex === 0;
+            nextBtn.disabled = currentSlideIndex === slidesData.length - 1;
+            prevBtnMobile.disabled = currentSlideIndex === 0;
+            nextBtnMobile.disabled = currentSlideIndex === slidesData.length - 1;
+        }
+
+        function renderPosterGrid() {
+            gridMount.innerHTML = slidesData.map(slide => `
+                <div class="w-full max-w-[390px]">
+                    ${renderSlideHTML(slide, slidesData.length)}
+                </div>
+            `).join('');
+        }
+
+        function goToSlide(index) {
+            if (index >= 0 && index < slidesData.length) {
+                currentSlideIndex = index;
+                updateCarousel();
+            }
+        }
+
+        function prevSlide() { goToSlide(currentSlideIndex - 1); }
+        function nextSlide() { goToSlide(currentSlideIndex + 1); }
+
+        prevBtn.addEventListener('click', prevSlide);
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtnMobile.addEventListener('click', prevSlide);
+        nextBtnMobile.addEventListener('click', nextSlide);
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !cartDrawerBackdrop.classList.contains('hidden')) {
+                closeCart();
+                return;
+            }
+            if (activeMode !== 'poster' || isPosterGridView) return;
+            if (e.key === 'ArrowLeft') prevSlide();
+            if (e.key === 'ArrowRight') nextSlide();
+        });
+
+        let touchStartX = 0;
+        let touchEndX = 0;
+        activeSlideMount.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        activeSlideMount.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            const diff = touchStartX - touchEndX;
+            if (Math.abs(diff) > 45) {
+                if (diff > 0) nextSlide();
+                else prevSlide();
+            }
+        }, { passive: true });
+
+        toggleGridBtn.addEventListener('click', () => {
+            isPosterGridView = !isPosterGridView;
+            if (isPosterGridView) {
+                carouselContainer.classList.add('hidden');
+                gridContainer.classList.remove('hidden');
+                toggleGridText.textContent = 'Mode Carousel';
+                renderPosterGrid();
+            } else {
+                gridContainer.classList.add('hidden');
+                carouselContainer.classList.remove('hidden');
+                toggleGridText.textContent = 'Lihat Semua';
+                updateCarousel();
+            }
+        });
+
+        // ---------- SCROLL TO TOP ----------
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 420) {
+                scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                scrollTopBtn.classList.add('opacity-100');
+            } else {
+                scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                scrollTopBtn.classList.remove('opacity-100');
+            }
+        }, { passive: true });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ---------- INITIALIZE ----------
+        const totalPlans = allApps.reduce((s, a) => s + a.plans.length, 0);
+        document.getElementById('statAppCount').textContent = allApps.length;
+        const statGrid = document.querySelectorAll('.font-display.text-cobalt.text-2xl.sm\\:text-3xl');
+        if (statGrid[1]) statGrid[1].textContent = totalPlans;
+
+        renderPopularApps();
+        renderCategoryChips();
+        renderCatalog();
+        updateCartUI();
+        updateCarousel();
+    </script>
+</body>
+</html>
