@@ -372,7 +372,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
                                     <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.67-1.4 1.28-1.92 1.36-.49.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.61-2.88-1.24-4.76-4.15-4.9-4.34-.14-.19-1.17-1.56-1.17-2.97s.74-2.1 1-2.39c.26-.29.57-.36.76-.36h.55c.18 0 .41-.07.64.49.24.57.81 1.97.88 2.11.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.12.19-.29.38-.24.64-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/>
                                 </svg>
-                                <span>Order WhatsApp</span>
+                                <span id="heroWaLabel">Order WhatsApp</span>
                             </a>
                             <button id="heroCopyWaBtn" type="button"
                                 class="inline-flex items-center justify-center gap-1.5 px-4 py-3 bg-paper hover:bg-creamdark text-cobalt border border-cobalt/35 text-xs font-bold uppercase tracking-[0.1em] rounded-sm transition-colors active:scale-[0.98]">
@@ -665,7 +665,7 @@
             </button>
             <a id="mobileWaBarBtn" href="#" target="_blank" rel="noopener noreferrer"
                 class="inline-flex items-center justify-center gap-1.5 px-4 h-11 bg-cobalt text-cream rounded-sm text-xs font-bold uppercase tracking-[0.08em] active:scale-[0.98] transition-transform shrink-0">
-                <span>Order WA</span>
+                <span id="mobileWaBarLabel">Order WA</span>
                 <span>↗</span>
             </a>
         </div>
@@ -1163,11 +1163,16 @@
         const scrollTopBtn = document.getElementById('scrollTopBtn');
         const toast = document.getElementById('toast');
 
-        // Wire static WA links
+        // Wire dynamic WA buttons (auto-include cart items when cart is not empty)
         const directWaUrl = buildWaDirectUrl();
-        document.getElementById('heroWaBtn').href = directWaUrl;
-        document.getElementById('footerWaBtn').href = directWaUrl;
-        document.getElementById('mobileWaBarBtn').href = directWaUrl;
+        const heroWaBtn = document.getElementById('heroWaBtn');
+        const heroWaLabel = document.getElementById('heroWaLabel');
+        const footerWaBtn = document.getElementById('footerWaBtn');
+        const mobileWaBarBtn = document.getElementById('mobileWaBarBtn');
+        const mobileWaBarLabel = document.getElementById('mobileWaBarLabel');
+        heroWaBtn.href = directWaUrl;
+        footerWaBtn.href = directWaUrl;
+        mobileWaBarBtn.href = directWaUrl;
 
         // ---------- TOAST & COPY ----------
         let toastTimer = null;
@@ -1521,6 +1526,19 @@
 
             const waMsgUrl = `https://wa.me/${WA_INTL}?text=${encodeURIComponent(buildCartMessage())}`;
             checkoutWaBtn.href = waMsgUrl;
+            heroWaBtn.href = waMsgUrl;
+            footerWaBtn.href = waMsgUrl;
+            mobileWaBarBtn.href = waMsgUrl;
+
+            if (totalQty > 0) {
+                heroWaLabel.textContent = `Order WA (${totalQty})`;
+                mobileWaBarLabel.textContent = `Order (${totalQty})`;
+                footerWaBtn.textContent = `Order WA (${totalQty}) ↗`;
+            } else {
+                heroWaLabel.textContent = 'Order WhatsApp';
+                mobileWaBarLabel.textContent = 'Order WA';
+                footerWaBtn.textContent = 'Chat WA ↗';
+            }
 
             if (cart.length === 0) {
                 checkoutWaBtn.classList.add('opacity-50', 'pointer-events-none');
@@ -1657,7 +1675,7 @@
 
                         <footer class="pt-4 border-t rule-cobalt flex items-end justify-between gap-3">
                             <div>
-                                <a href="${buildWaDirectUrl()}" target="_blank" rel="noopener noreferrer"
+                                <a href="https://wa.me/${WA_INTL}?text=${encodeURIComponent(buildCartMessage())}" target="_blank" rel="noopener noreferrer"
                                    class="inline-flex items-center gap-2 px-4 py-2.5 bg-cobalt hover:bg-cobaltdeep text-cream text-[11px] font-bold uppercase tracking-[0.12em] rounded-sm transition-colors">
                                     <span>Order WA</span>
                                     <span class="font-normal opacity-80">→</span>
@@ -1762,7 +1780,7 @@
                     </div>
 
                     <footer class="pt-2.5 border-t border-cobalt/35 flex items-center justify-between gap-2">
-                        <a href="${buildWaDirectUrl()}" target="_blank" rel="noopener noreferrer"
+                        <a href="https://wa.me/${WA_INTL}?text=${encodeURIComponent(buildCartMessage())}" target="_blank" rel="noopener noreferrer"
                            class="inline-flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-[0.12em] text-cobalt hover:text-terracotta transition-colors">
                             <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
                             <span>WA: ${WA_DISPLAY}</span>
